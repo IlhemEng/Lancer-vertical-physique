@@ -1,0 +1,7 @@
+ÉNONCÉ DU PROBLÈME
+Un objet est lancé verticalement vers le haut depuis le sol avec une vitesse initiale $v_0 = 15\text{ m/s}$ et une accélération de pesanteur $g = 9.81\text{ m/s}^2$.
+Questions :
+Calculer le temps nécessaire pour atteindre la hauteur maximale.
+Calculer la hauteur maximale atteinte par l'objet.
+Calculer le temps de vol total avant de retoucher le sol.
+Calculer la vitesse de l'objet juste avant l'impact au sol.
